@@ -187,18 +187,25 @@ def main():
     paket_idler = set(yeni.keys())
     golcu_mac = {k: v for k, v in golcu_mac.items() if k in paket_idler}
     with gzip.open("cikti/golcu_mac.json.gz", "wt", encoding="utf-8") as f: json.dump(golcu_mac, f, ensure_ascii=False, separators=(",", ":"))
-    sayim = {}
-    sinir = int(time.time() * 1000) - 400 * 86_400_000
-    for mid, goller in golcu_mac.items():
+    # Yalnız bu sezon (1 Temmuz'dan beri): geçen sezonun golcüleri (ayrılanlar) "kadroda yok" uyarısı üretmesin.
+    # Bir oyuncu sonradan başka takım için gol attıysa (transfer) eski takımın listesinden düşer.
+    bt = datetime.datetime.now(datetime.timezone.utc)
+    sezon = datetime.datetime(bt.year if bt.month >= 7 else bt.year - 1, 7, 1, tzinfo=datetime.timezone.utc)
+    sinir = int(sezon.timestamp() * 1000)
+    sayim = {}; son_takim = {}
+    for mid, goller in sorted(golcu_mac.items(), key=lambda x: (yeni.get(x[0]) or [0, 0, 0])[2]):
         m = yeni.get(mid)
         if not m or m[2] < sinir: continue
         for takim, oyuncu, ad in goller:
             t = sayim.setdefault(takim, {})
-            g = t.setdefault(oyuncu, [ad, 0, set()])
-            g[1] += 1; g[2].add(mid)
+            g = t.setdefault(oyuncu, [ad, 0, set(), 0])
+            g[1] += 1; g[2].add(mid); g[3] = max(g[3], m[2])
+            # Kulüp golü (milli takım hariç: paket yalnız kulüp ligleri) en son hangi takımda
+            if son_takim.get(oyuncu, (0, None))[0] <= m[2]: son_takim[oyuncu] = (m[2], takim)
     golculer = {}
     for takim, oyuncular in sayim.items():
-        liste = sorted(oyuncular.items(), key=lambda x: -x[1][1])[:8]
+        liste = [(oid, v) for oid, v in oyuncular.items() if son_takim.get(oid, (0, takim))[1] == takim]
+        liste = sorted(liste, key=lambda x: -x[1][1])[:8]
         golculer[takim] = [[oid, v[0], v[1], len(v[2])] for oid, v in liste]
     json.dump(golculer, open("cikti/golculer.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print("golcü takım", len(golculer), flush=True)
