@@ -20,6 +20,17 @@ from eslestirme import benzerlik
 IST = datetime.timezone(datetime.timedelta(hours=3))
 BITTI = {"STATUS_FULL_TIME", "STATUS_FINAL", "STATUS_FINAL_PEN", "STATUS_FINAL_AET"}
 KOMB = {"1/2": 1.15, "2/1": 0.85, "X/1": 0.95, "X/2": 0.97, "1/X": 1.0, "2/X": 1.15, "X/X": 1.0}
+# Dönüşler doğrusal kalibrasyon (Aralık 2026, 1.065 canlı İddaa maçı, yarıda oturt / yarıda test): bağımsız yarılar modeli
+# 1/2 ve 2/1'i ortalamada ~1,8 kat az görüyor ve maçlar arasında ayırt etme gücü zayıf → p' = α + β·p
+LIN = {"1/2": (0.016, 0.70), "2/1": (0.022, 0.40)}
+KAL_BAS = "2026-12-02"  # canlı düzeltme bu kalibrasyondan sonraki günlerden hesaplanır
+
+
+def kal(kk, v):
+    a, b = LIN.get(kk, (0.0, KOMB[kk]))
+    return a + b * v
+
+
 K12, K21, K6, ILK_YARI = KOMB["1/2"], KOMB["2/1"], 0.90, 0.44
 DONUSLER = ["1/2", "2/1"]; BERABERLIKLILER = ["X/1", "X/2", "1/X", "2/X"]
 BERABERLIK_EN_AZ_ORAN = 3.5; LISTE_DONUS = 4; LISTE_BERABERLIK = 4; LISTE_GOL = 8; ILK3 = 3
@@ -84,7 +95,7 @@ def kombinasyonlar(lam, mu, s=ILK_YARI):
 
 def donus(lam, mu, s=ILK_YARI):
     k, oe, od, _ = kombinasyonlar(lam, mu, s)
-    return k["1/2"] * K12, k["2/1"] * K21, oe, od
+    return kal("1/2", k["1/2"]), kal("2/1", k["2/1"]), oe, od
 
 
 def en_iyi3(liste):
@@ -183,16 +194,16 @@ def kilitle(gun, kayit, pin, gunluk_satir, simdi, k_donus=1.0, k_gol=1.0):
         temel = {"id": e[1], "nesine": n["c"], "mac": f"{n['ev']} – {n['dep']}", "lig": n.get("lig"), "t": n["t"], "saat": saat, "kaynak": kaynak}
         if iy and len(iy) == 9:
             ham, oe, od, ob = kombinasyonlar(*lm)
-            kal = {kk: min(0.95, v * KOMB[kk] * k_donus) for kk, v in ham.items()}
+            kal_ = {kk: min(0.95, kal(kk, v) * k_donus) for kk, v in ham.items()}
             oranlar = dict(zip(IYMS, iy))
             ortak = {"evOnde": round(oe, 3), "depOnde": round(od, 3), "iyBerabere": round(ob, 3), "xg": [round(lm[0], 2), round(lm[1], 2)],
-                     "hepsi": {kk: round(v, 4) for kk, v in kal.items()}, "kCanli": round(k_donus, 4)}
-            pz = "1/2" if kal["1/2"] >= kal["2/1"] else "2/1"
-            secim_d.append({**temel, "tur": "dönüş", "pazar": pz, "p": round(kal[pz], 4), "oran": oranlar.get(pz), "p12": round(kal["1/2"], 4), "p21": round(kal["2/1"], 4), **ortak})
+                     "hepsi": {kk: round(v, 4) for kk, v in kal_.items()}, "kCanli": round(k_donus, 4)}
+            pz = "1/2" if kal_["1/2"] >= kal_["2/1"] else "2/1"
+            secim_d.append({**temel, "tur": "dönüş", "pazar": pz, "p": round(kal_[pz], 4), "oran": oranlar.get(pz), "p12": round(kal_["1/2"], 4), "p21": round(kal_["2/1"], 4), **ortak})
             havuz = [kk for kk in BERABERLIKLILER if (oranlar.get(kk) or 0) >= BERABERLIK_EN_AZ_ORAN]
             if havuz:
-                pz = max(havuz, key=lambda kk: kal[kk])
-                secim_b.append({**temel, "tur": "beraberlik", "pazar": pz, "p": round(kal[pz], 4), "oran": oranlar.get(pz), **ortak})
+                pz = max(havuz, key=lambda kk: kal_[kk])
+                secim_b.append({**temel, "tur": "beraberlik", "pazar": pz, "p": round(kal_[pz], 4), "oran": oranlar.get(pz), **ortak})
         if gg and len(gg) == 4 and gg[3]:
             if pu6 is not None:
                 t6 = toplam(pu6, cizgi6)
@@ -251,19 +262,21 @@ def _kapat(x, canli=True):
 
 def ozet(klasor):
     o = {"donus": _bos(), "gol6": _bos(), "gunler": []}
-    ilk3 = {"donus": _bos(), "gol6": _bos()}
+    ilk3 = {"donus": _bos(), "gol6": _bos()}; kalib = {"donus": _bos(), "gol6": _bos()}
     for yol in sorted(glob.glob(f"{klasor}/2*.json")):
         f = oku(yol, {})
         satir = {"gun": f.get("gun")}
         for k in ("donus", "gol6"):
             sec = [s for s in f.get(k, []) if isinstance(s.get("sonuc"), bool)]
             _topla(o[k], sec); _topla(ilk3[k], [s for s in sec if s.get("ilk3")])
+            if (f.get("gun") or "") >= KAL_BAS: _topla(kalib[k], sec)
             t = sum(1 for s in sec if s["sonuc"]); g = sum(s["oran"] for s in sec if s["sonuc"] and s.get("oran"))
             satir[k] = {"secim": len(sec), "tuttu": t, "bekleyen": sum(1 for s in f.get(k, []) if s.get("sonuc") is None), "getiri": round(g / len(sec), 3) if sec else None,
                         "ilk3Tuttu": sum(1 for s in sec if s.get("ilk3") and s["sonuc"]), "ilk3Secim": sum(1 for s in sec if s.get("ilk3"))}
         o["gunler"].append(satir)
     for k in ("donus", "gol6"):
         _kapat(o[k]); _kapat(ilk3[k], canli=False); o[k]["ilk3"] = ilk3[k]
+        _kapat(kalib[k]); o[k]["kalibrasyon"] = kalib[k]["kalibrasyon"]  # yalnız yeni kalibrasyondan sonrası
     o["uretim"] = int(datetime.datetime.now(datetime.timezone.utc).timestamp() * 1000)
     return o
 
