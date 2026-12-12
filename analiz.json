@@ -1,0 +1,1078 @@
+{
+ "uretim": 1797104844210,
+ "mac": 566,
+ "gruplar": [
+  {
+   "lig": "*",
+   "pazar": "*",
+   "n": 7386,
+   "ortDeger": 0.8366,
+   "getiri": 0.8354,
+   "isabet": 0.4744,
+   "pinnacleOrt": 0.4751
+  },
+  {
+   "lig": "*",
+   "pazar": "değer <0,90",
+   "n": 7179,
+   "ortDeger": 0.8332,
+   "getiri": 0.8293,
+   "isabet": 0.4757,
+   "pinnacleOrt": 0.4776
+  },
+  {
+   "lig": "*",
+   "pazar": "MS",
+   "n": 1679,
+   "ortDeger": 0.8399,
+   "getiri": 0.842,
+   "isabet": 0.3276,
+   "pinnacleOrt": 0.328
+  },
+  {
+   "lig": "*",
+   "pazar": "ÇŞ",
+   "n": 1435,
+   "ortDeger": 0.8345,
+   "getiri": 0.837,
+   "isabet": 0.6314,
+   "pinnacleOrt": 0.632
+  },
+  {
+   "lig": "*",
+   "pazar": "KG",
+   "n": 1130,
+   "ortDeger": 0.8416,
+   "getiri": 0.8414,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "*",
+   "pazar": "2,5 A/Ü",
+   "n": 1128,
+   "ortDeger": 0.8397,
+   "getiri": 0.8308,
+   "isabet": 0.4991,
+   "pinnacleOrt": 0.4995
+  },
+  {
+   "lig": "*",
+   "pazar": "3,5 A/Ü",
+   "n": 1125,
+   "ortDeger": 0.8361,
+   "getiri": 0.8512,
+   "isabet": 0.4987,
+   "pinnacleOrt": 0.4981
+  },
+  {
+   "lig": "*",
+   "pazar": "1,5 A/Ü",
+   "n": 889,
+   "ortDeger": 0.8238,
+   "getiri": 0.7986,
+   "isabet": 0.4038,
+   "pinnacleOrt": 0.4079
+  },
+  {
+   "lig": "eng.2",
+   "pazar": "MS",
+   "n": 189,
+   "ortDeger": 0.8391,
+   "getiri": 0.8386,
+   "isabet": 0.3333,
+   "pinnacleOrt": 0.3333
+  },
+  {
+   "lig": "*",
+   "pazar": "değer 0,90–0,95",
+   "n": 168,
+   "ortDeger": 0.9173,
+   "getiri": 1.0741,
+   "isabet": 0.4643,
+   "pinnacleOrt": 0.408
+  },
+  {
+   "lig": "eng.2",
+   "pazar": "ÇŞ",
+   "n": 162,
+   "ortDeger": 0.8341,
+   "getiri": 0.8593,
+   "isabet": 0.6481,
+   "pinnacleOrt": 0.6364
+  },
+  {
+   "lig": "ita.2",
+   "pazar": "MS",
+   "n": 156,
+   "ortDeger": 0.8344,
+   "getiri": 0.8178,
+   "isabet": 0.3333,
+   "pinnacleOrt": 0.3333
+  },
+  {
+   "lig": "ita.2",
+   "pazar": "ÇŞ",
+   "n": 149,
+   "ortDeger": 0.8354,
+   "getiri": 0.8226,
+   "isabet": 0.651,
+   "pinnacleOrt": 0.6585
+  },
+  {
+   "lig": "ita.1",
+   "pazar": "MS",
+   "n": 129,
+   "ortDeger": 0.841,
+   "getiri": 0.7333,
+   "isabet": 0.3333,
+   "pinnacleOrt": 0.3333
+  },
+  {
+   "lig": "eng.2",
+   "pazar": "2,5 A/Ü",
+   "n": 126,
+   "ortDeger": 0.8384,
+   "getiri": 0.8255,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "eng.2",
+   "pazar": "KG",
+   "n": 126,
+   "ortDeger": 0.839,
+   "getiri": 0.817,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "eng.2",
+   "pazar": "3,5 A/Ü",
+   "n": 125,
+   "ortDeger": 0.8359,
+   "getiri": 0.8158,
+   "isabet": 0.496,
+   "pinnacleOrt": 0.4976
+  },
+  {
+   "lig": "esp.2",
+   "pazar": "MS",
+   "n": 117,
+   "ortDeger": 0.8348,
+   "getiri": 0.8217,
+   "isabet": 0.3333,
+   "pinnacleOrt": 0.3333
+  },
+  {
+   "lig": "esp.2",
+   "pazar": "ÇŞ",
+   "n": 111,
+   "ortDeger": 0.8358,
+   "getiri": 0.8222,
+   "isabet": 0.6486,
+   "pinnacleOrt": 0.657
+  },
+  {
+   "lig": "eng.1",
+   "pazar": "MS",
+   "n": 110,
+   "ortDeger": 0.8765,
+   "getiri": 0.8762,
+   "isabet": 0.3273,
+   "pinnacleOrt": 0.333
+  },
+  {
+   "lig": "eng.2",
+   "pazar": "1,5 A/Ü",
+   "n": 110,
+   "ortDeger": 0.8238,
+   "getiri": 0.7565,
+   "isabet": 0.4273,
+   "pinnacleOrt": 0.4506
+  },
+  {
+   "lig": "ger.1",
+   "pazar": "MS",
+   "n": 105,
+   "ortDeger": 0.8375,
+   "getiri": 0.7922,
+   "isabet": 0.3333,
+   "pinnacleOrt": 0.3333
+  },
+  {
+   "lig": "ita.2",
+   "pazar": "2,5 A/Ü",
+   "n": 104,
+   "ortDeger": 0.8389,
+   "getiri": 0.8248,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ita.2",
+   "pazar": "3,5 A/Ü",
+   "n": 104,
+   "ortDeger": 0.8298,
+   "getiri": 0.7832,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ita.2",
+   "pazar": "KG",
+   "n": 104,
+   "ortDeger": 0.8408,
+   "getiri": 0.8228,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ita.2",
+   "pazar": "1,5 A/Ü",
+   "n": 102,
+   "ortDeger": 0.8343,
+   "getiri": 0.7242,
+   "isabet": 0.4902,
+   "pinnacleOrt": 0.494
+  },
+  {
+   "lig": "ita.1",
+   "pazar": "ÇŞ",
+   "n": 99,
+   "ortDeger": 0.8346,
+   "getiri": 0.7797,
+   "isabet": 0.6162,
+   "pinnacleOrt": 0.6109
+  },
+  {
+   "lig": "tur.1",
+   "pazar": "MS",
+   "n": 98,
+   "ortDeger": 0.8317,
+   "getiri": 0.7947,
+   "isabet": 0.3265,
+   "pinnacleOrt": 0.3277
+  },
+  {
+   "lig": "eng.1",
+   "pazar": "ÇŞ",
+   "n": 96,
+   "ortDeger": 0.8505,
+   "getiri": 0.8498,
+   "isabet": 0.6354,
+   "pinnacleOrt": 0.6433
+  },
+  {
+   "lig": "ger.1",
+   "pazar": "ÇŞ",
+   "n": 88,
+   "ortDeger": 0.8342,
+   "getiri": 0.7966,
+   "isabet": 0.6136,
+   "pinnacleOrt": 0.6345
+  },
+  {
+   "lig": "sco.1",
+   "pazar": "MS",
+   "n": 88,
+   "ortDeger": 0.84,
+   "getiri": 0.8673,
+   "isabet": 0.3182,
+   "pinnacleOrt": 0.3225
+  },
+  {
+   "lig": "ger.2",
+   "pazar": "MS",
+   "n": 87,
+   "ortDeger": 0.8352,
+   "getiri": 0.8115,
+   "isabet": 0.3333,
+   "pinnacleOrt": 0.3333
+  },
+  {
+   "lig": "ita.1",
+   "pazar": "2,5 A/Ü",
+   "n": 86,
+   "ortDeger": 0.8423,
+   "getiri": 0.8356,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ita.1",
+   "pazar": "KG",
+   "n": 86,
+   "ortDeger": 0.8438,
+   "getiri": 0.8379,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ita.1",
+   "pazar": "3,5 A/Ü",
+   "n": 85,
+   "ortDeger": 0.8345,
+   "getiri": 0.8133,
+   "isabet": 0.4941,
+   "pinnacleOrt": 0.4964
+  },
+  {
+   "lig": "tur.1",
+   "pazar": "ÇŞ",
+   "n": 82,
+   "ortDeger": 0.8293,
+   "getiri": 0.8054,
+   "isabet": 0.6098,
+   "pinnacleOrt": 0.6242
+  },
+  {
+   "lig": "ger.2",
+   "pazar": "ÇŞ",
+   "n": 82,
+   "ortDeger": 0.8347,
+   "getiri": 0.836,
+   "isabet": 0.6585,
+   "pinnacleOrt": 0.6558
+  },
+  {
+   "lig": "ned.1",
+   "pazar": "MS",
+   "n": 81,
+   "ortDeger": 0.8447,
+   "getiri": 1.0104,
+   "isabet": 0.321,
+   "pinnacleOrt": 0.3148
+  },
+  {
+   "lig": "esp.2",
+   "pazar": "2,5 A/Ü",
+   "n": 78,
+   "ortDeger": 0.8411,
+   "getiri": 0.8551,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "esp.2",
+   "pazar": "KG",
+   "n": 78,
+   "ortDeger": 0.8415,
+   "getiri": 0.8473,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "esp.1",
+   "pazar": "MS",
+   "n": 78,
+   "ortDeger": 0.8312,
+   "getiri": 0.9471,
+   "isabet": 0.3205,
+   "pinnacleOrt": 0.3138
+  },
+  {
+   "lig": "esp.2",
+   "pazar": "3,5 A/Ü",
+   "n": 77,
+   "ortDeger": 0.8348,
+   "getiri": 0.9445,
+   "isabet": 0.4935,
+   "pinnacleOrt": 0.4961
+  },
+  {
+   "lig": "fra.1",
+   "pazar": "MS",
+   "n": 75,
+   "ortDeger": 0.8357,
+   "getiri": 0.7999,
+   "isabet": 0.3333,
+   "pinnacleOrt": 0.3333
+  },
+  {
+   "lig": "esp.2",
+   "pazar": "1,5 A/Ü",
+   "n": 75,
+   "ortDeger": 0.8315,
+   "getiri": 0.7691,
+   "isabet": 0.48,
+   "pinnacleOrt": 0.4877
+  },
+  {
+   "lig": "sco.1",
+   "pazar": "ÇŞ",
+   "n": 75,
+   "ortDeger": 0.8349,
+   "getiri": 0.8752,
+   "isabet": 0.6533,
+   "pinnacleOrt": 0.6269
+  },
+  {
+   "lig": "uefa.europa",
+   "pazar": "MS",
+   "n": 75,
+   "ortDeger": 0.8389,
+   "getiri": 0.882,
+   "isabet": 0.3067,
+   "pinnacleOrt": 0.3131
+  },
+  {
+   "lig": "eng.1",
+   "pazar": "3,5 A/Ü",
+   "n": 74,
+   "ortDeger": 0.8357,
+   "getiri": 0.8236,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "eng.1",
+   "pazar": "KG",
+   "n": 74,
+   "ortDeger": 0.8419,
+   "getiri": 0.8824,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "eng.1",
+   "pazar": "2,5 A/Ü",
+   "n": 72,
+   "ortDeger": 0.8397,
+   "getiri": 0.8554,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ger.1",
+   "pazar": "2,5 A/Ü",
+   "n": 70,
+   "ortDeger": 0.8376,
+   "getiri": 0.8074,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ger.1",
+   "pazar": "3,5 A/Ü",
+   "n": 70,
+   "ortDeger": 0.8385,
+   "getiri": 0.8337,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ger.1",
+   "pazar": "KG",
+   "n": 70,
+   "ortDeger": 0.8419,
+   "getiri": 0.8416,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ita.1",
+   "pazar": "1,5 A/Ü",
+   "n": 66,
+   "ortDeger": 0.8308,
+   "getiri": 0.7883,
+   "isabet": 0.3788,
+   "pinnacleOrt": 0.3951
+  },
+  {
+   "lig": "tur.1",
+   "pazar": "2,5 A/Ü",
+   "n": 66,
+   "ortDeger": 0.8401,
+   "getiri": 0.8405,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "tur.1",
+   "pazar": "KG",
+   "n": 66,
+   "ortDeger": 0.8406,
+   "getiri": 0.8562,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "fra.2",
+   "pazar": "MS",
+   "n": 66,
+   "ortDeger": 0.8329,
+   "getiri": 0.848,
+   "isabet": 0.3333,
+   "pinnacleOrt": 0.3333
+  },
+  {
+   "lig": "esp.1",
+   "pazar": "ÇŞ",
+   "n": 65,
+   "ortDeger": 0.8282,
+   "getiri": 0.8685,
+   "isabet": 0.6308,
+   "pinnacleOrt": 0.6153
+  },
+  {
+   "lig": "tur.1",
+   "pazar": "3,5 A/Ü",
+   "n": 65,
+   "ortDeger": 0.8362,
+   "getiri": 0.9203,
+   "isabet": 0.5077,
+   "pinnacleOrt": 0.4955
+  },
+  {
+   "lig": "ned.1",
+   "pazar": "ÇŞ",
+   "n": 64,
+   "ortDeger": 0.8351,
+   "getiri": 0.9044,
+   "isabet": 0.6094,
+   "pinnacleOrt": 0.6045
+  },
+  {
+   "lig": "uefa.europa.conf",
+   "pazar": "MS",
+   "n": 64,
+   "ortDeger": 0.8473,
+   "getiri": 0.7545,
+   "isabet": 0.3125,
+   "pinnacleOrt": 0.3183
+  },
+  {
+   "lig": "bel.1",
+   "pazar": "MS",
+   "n": 63,
+   "ortDeger": 0.8384,
+   "getiri": 0.7878,
+   "isabet": 0.3333,
+   "pinnacleOrt": 0.3333
+  },
+  {
+   "lig": "fra.2",
+   "pazar": "ÇŞ",
+   "n": 61,
+   "ortDeger": 0.8345,
+   "getiri": 0.843,
+   "isabet": 0.6393,
+   "pinnacleOrt": 0.6517
+  },
+  {
+   "lig": "eng.1",
+   "pazar": "1,5 A/Ü",
+   "n": 60,
+   "ortDeger": 0.8288,
+   "getiri": 0.8053,
+   "isabet": 0.4167,
+   "pinnacleOrt": 0.4346
+  },
+  {
+   "lig": "sco.1",
+   "pazar": "2,5 A/Ü",
+   "n": 60,
+   "ortDeger": 0.8422,
+   "getiri": 0.82,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "sco.1",
+   "pazar": "3,5 A/Ü",
+   "n": 60,
+   "ortDeger": 0.8358,
+   "getiri": 0.8828,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "sco.1",
+   "pazar": "KG",
+   "n": 60,
+   "ortDeger": 0.8422,
+   "getiri": 0.8608,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "fra.1",
+   "pazar": "ÇŞ",
+   "n": 59,
+   "ortDeger": 0.833,
+   "getiri": 0.8231,
+   "isabet": 0.6102,
+   "pinnacleOrt": 0.6182
+  },
+  {
+   "lig": "ger.2",
+   "pazar": "2,5 A/Ü",
+   "n": 58,
+   "ortDeger": 0.8398,
+   "getiri": 0.835,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ger.2",
+   "pazar": "3,5 A/Ü",
+   "n": 58,
+   "ortDeger": 0.8407,
+   "getiri": 0.8522,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ger.2",
+   "pazar": "KG",
+   "n": 58,
+   "ortDeger": 0.8418,
+   "getiri": 0.8709,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ned.1",
+   "pazar": "2,5 A/Ü",
+   "n": 56,
+   "ortDeger": 0.8418,
+   "getiri": 0.7752,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ned.1",
+   "pazar": "3,5 A/Ü",
+   "n": 56,
+   "ortDeger": 0.8382,
+   "getiri": 0.848,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "ned.1",
+   "pazar": "KG",
+   "n": 54,
+   "ortDeger": 0.8446,
+   "getiri": 0.8033,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "esp.1",
+   "pazar": "KG",
+   "n": 54,
+   "ortDeger": 0.8408,
+   "getiri": 0.8685,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "uefa.europa.conf",
+   "pazar": "ÇŞ",
+   "n": 54,
+   "ortDeger": 0.8371,
+   "getiri": 0.7826,
+   "isabet": 0.6111,
+   "pinnacleOrt": 0.6239
+  },
+  {
+   "lig": "esp.1",
+   "pazar": "3,5 A/Ü",
+   "n": 53,
+   "ortDeger": 0.8386,
+   "getiri": 0.8545,
+   "isabet": 0.5094,
+   "pinnacleOrt": 0.4941
+  },
+  {
+   "lig": "tur.1",
+   "pazar": "1,5 A/Ü",
+   "n": 53,
+   "ortDeger": 0.8249,
+   "getiri": 0.6955,
+   "isabet": 0.3962,
+   "pinnacleOrt": 0.4171
+  },
+  {
+   "lig": "esp.1",
+   "pazar": "2,5 A/Ü",
+   "n": 52,
+   "ortDeger": 0.8408,
+   "getiri": 0.8194,
+   "isabet": 0.4808,
+   "pinnacleOrt": 0.4885
+  },
+  {
+   "lig": "uefa.europa",
+   "pazar": "2,5 A/Ü",
+   "n": 52,
+   "ortDeger": 0.8364,
+   "getiri": 0.8331,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "uefa.europa",
+   "pazar": "3,5 A/Ü",
+   "n": 52,
+   "ortDeger": 0.837,
+   "getiri": 0.896,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "uefa.europa",
+   "pazar": "KG",
+   "n": 52,
+   "ortDeger": 0.8412,
+   "getiri": 0.8525,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "uefa.europa",
+   "pazar": "ÇŞ",
+   "n": 51,
+   "ortDeger": 0.8254,
+   "getiri": 0.93,
+   "isabet": 0.6078,
+   "pinnacleOrt": 0.5581
+  },
+  {
+   "lig": "bel.1",
+   "pazar": "ÇŞ",
+   "n": 50,
+   "ortDeger": 0.8336,
+   "getiri": 0.7652,
+   "isabet": 0.58,
+   "pinnacleOrt": 0.6192
+  },
+  {
+   "lig": "fra.1",
+   "pazar": "2,5 A/Ü",
+   "n": 50,
+   "ortDeger": 0.8408,
+   "getiri": 0.8262,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "fra.1",
+   "pazar": "3,5 A/Ü",
+   "n": 50,
+   "ortDeger": 0.838,
+   "getiri": 0.8024,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "fra.1",
+   "pazar": "KG",
+   "n": 50,
+   "ortDeger": 0.8434,
+   "getiri": 0.815,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "por.1",
+   "pazar": "MS",
+   "n": 49,
+   "ortDeger": 0.8362,
+   "getiri": 0.809,
+   "isabet": 0.3061,
+   "pinnacleOrt": 0.3132
+  },
+  {
+   "lig": "uefa.champions",
+   "pazar": "MS",
+   "n": 49,
+   "ortDeger": 0.837,
+   "getiri": 1.1657,
+   "isabet": 0.3265,
+   "pinnacleOrt": 0.3136
+  },
+  {
+   "lig": "uefa.champions",
+   "pazar": "ÇŞ",
+   "n": 45,
+   "ortDeger": 0.8257,
+   "getiri": 0.9467,
+   "isabet": 0.6667,
+   "pinnacleOrt": 0.6383
+  },
+  {
+   "lig": "fra.2",
+   "pazar": "2,5 A/Ü",
+   "n": 44,
+   "ortDeger": 0.8396,
+   "getiri": 0.8595,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "fra.2",
+   "pazar": "3,5 A/Ü",
+   "n": 44,
+   "ortDeger": 0.8334,
+   "getiri": 0.9393,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "fra.2",
+   "pazar": "KG",
+   "n": 44,
+   "ortDeger": 0.8408,
+   "getiri": 0.8764,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "uefa.europa.conf",
+   "pazar": "2,5 A/Ü",
+   "n": 44,
+   "ortDeger": 0.8412,
+   "getiri": 0.7945,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "uefa.europa.conf",
+   "pazar": "3,5 A/Ü",
+   "n": 44,
+   "ortDeger": 0.8338,
+   "getiri": 0.8457,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "uefa.europa.conf",
+   "pazar": "KG",
+   "n": 44,
+   "ortDeger": 0.8425,
+   "getiri": 0.8468,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "bel.1",
+   "pazar": "2,5 A/Ü",
+   "n": 42,
+   "ortDeger": 0.8413,
+   "getiri": 0.8376,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "bel.1",
+   "pazar": "3,5 A/Ü",
+   "n": 42,
+   "ortDeger": 0.8439,
+   "getiri": 0.9264,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "bel.1",
+   "pazar": "KG",
+   "n": 42,
+   "ortDeger": 0.8419,
+   "getiri": 0.8324,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "por.1",
+   "pazar": "ÇŞ",
+   "n": 42,
+   "ortDeger": 0.8311,
+   "getiri": 0.8114,
+   "isabet": 0.5952,
+   "pinnacleOrt": 0.6198
+  },
+  {
+   "lig": "sco.1",
+   "pazar": "1,5 A/Ü",
+   "n": 42,
+   "ortDeger": 0.8272,
+   "getiri": 0.8781,
+   "isabet": 0.3571,
+   "pinnacleOrt": 0.355
+  },
+  {
+   "lig": "fra.2",
+   "pazar": "1,5 A/Ü",
+   "n": 42,
+   "ortDeger": 0.8303,
+   "getiri": 1.001,
+   "isabet": 0.5238,
+   "pinnacleOrt": 0.4854
+  },
+  {
+   "lig": "fra.1",
+   "pazar": "1,5 A/Ü",
+   "n": 41,
+   "ortDeger": 0.8247,
+   "getiri": 0.7261,
+   "isabet": 0.4146,
+   "pinnacleOrt": 0.4244
+  },
+  {
+   "lig": "esp.1",
+   "pazar": "1,5 A/Ü",
+   "n": 41,
+   "ortDeger": 0.8161,
+   "getiri": 1.001,
+   "isabet": 0.4146,
+   "pinnacleOrt": 0.4023
+  },
+  {
+   "lig": "ger.1",
+   "pazar": "1,5 A/Ü",
+   "n": 40,
+   "ortDeger": 0.8004,
+   "getiri": 0.8882,
+   "isabet": 0.25,
+   "pinnacleOrt": 0.233
+  },
+  {
+   "lig": "ger.2",
+   "pazar": "1,5 A/Ü",
+   "n": 38,
+   "ortDeger": 0.8215,
+   "getiri": 0.7497,
+   "isabet": 0.3158,
+   "pinnacleOrt": 0.3267
+  },
+  {
+   "lig": "uefa.europa",
+   "pazar": "1,5 A/Ü",
+   "n": 35,
+   "ortDeger": 0.8044,
+   "getiri": 0.8431,
+   "isabet": 0.3714,
+   "pinnacleOrt": 0.3264
+  },
+  {
+   "lig": "bel.1",
+   "pazar": "1,5 A/Ü",
+   "n": 34,
+   "ortDeger": 0.8207,
+   "getiri": 0.7532,
+   "isabet": 0.3824,
+   "pinnacleOrt": 0.4187
+  },
+  {
+   "lig": "por.1",
+   "pazar": "2,5 A/Ü",
+   "n": 34,
+   "ortDeger": 0.8399,
+   "getiri": 0.8862,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "por.1",
+   "pazar": "KG",
+   "n": 34,
+   "ortDeger": 0.8416,
+   "getiri": 0.8441,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "uefa.champions",
+   "pazar": "2,5 A/Ü",
+   "n": 34,
+   "ortDeger": 0.8303,
+   "getiri": 0.8488,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "uefa.champions",
+   "pazar": "3,5 A/Ü",
+   "n": 34,
+   "ortDeger": 0.839,
+   "getiri": 0.8421,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "uefa.champions",
+   "pazar": "KG",
+   "n": 34,
+   "ortDeger": 0.8421,
+   "getiri": 0.7753,
+   "isabet": 0.5,
+   "pinnacleOrt": 0.5
+  },
+  {
+   "lig": "uefa.europa.conf",
+   "pazar": "1,5 A/Ü",
+   "n": 33,
+   "ortDeger": 0.8324,
+   "getiri": 0.6855,
+   "isabet": 0.3636,
+   "pinnacleOrt": 0.3908
+  },
+  {
+   "lig": "por.1",
+   "pazar": "3,5 A/Ü",
+   "n": 32,
+   "ortDeger": 0.834,
+   "getiri": 0.7862,
+   "isabet": 0.4688,
+   "pinnacleOrt": 0.4807
+  },
+  {
+   "lig": "por.1",
+   "pazar": "1,5 A/Ü",
+   "n": 31,
+   "ortDeger": 0.8238,
+   "getiri": 0.86,
+   "isabet": 0.4839,
+   "pinnacleOrt": 0.4648
+  },
+  {
+   "lig": "*",
+   "pazar": "değer 0,95–1,00",
+   "n": 29,
+   "ortDeger": 0.9663,
+   "getiri": 1.0152,
+   "isabet": 0.3448,
+   "pinnacleOrt": 0.3078
+  },
+  {
+   "lig": "ned.1",
+   "pazar": "1,5 A/Ü",
+   "n": 28,
+   "ortDeger": 0.8132,
+   "getiri": 0.8379,
+   "isabet": 0.1786,
+   "pinnacleOrt": 0.1704
+  },
+  {
+   "lig": "uefa.champions",
+   "pazar": "1,5 A/Ü",
+   "n": 18,
+   "ortDeger": 0.7813,
+   "getiri": 0.9078,
+   "isabet": 0.2222,
+   "pinnacleOrt": 0.1768
+  },
+  {
+   "lig": "*",
+   "pazar": "değer ≥1,00",
+   "n": 10,
+   "ortDeger": 1.507,
+   "getiri": 0.672,
+   "isabet": 0.1,
+   "pinnacleOrt": 0.2838
+  }
+ ],
+ "not": "ortDeger: İddaa oranı × Pinnacle olasılığı ortalaması (1 üstü İddaa fazla ödüyor). getiri: 1 ₺ tekli ortalama dönüş. Güvenilirlik için n ≥ 150."
+}
