@@ -1,0 +1,98 @@
+{
+ "gun": "2026-12-23",
+ "kilit": 1798023049752,
+ "kilitSaat": "2026-12-23 13:50",
+ "donus": [
+  {
+   "id": "401896717",
+   "nesine": 3452279,
+   "mac": "Olympiakos – Aek",
+   "lig": "Yunanistan Süper Lig",
+   "t": 1798048800000,
+   "saat": "21:00",
+   "kaynak": "İddaa",
+   "tur": "dönüş",
+   "pazar": "2/1",
+   "p": 0.0317,
+   "oran": 23.6,
+   "p12": 0.0261,
+   "p21": 0.0317,
+   "evOnde": 0.372,
+   "depOnde": 0.213,
+   "iyBerabere": 0.415,
+   "xg": [
+    1.65,
+    1.07
+   ],
+   "hepsi": {
+    "1/2": 0.0261,
+    "2/1": 0.0317,
+    "1/X": 0.0468,
+    "2/X": 0.0538,
+    "X/1": 0.1574,
+    "X/2": 0.0887,
+    "X/X": 0.1426
+   },
+   "kCanli": 0.9633,
+   "ilk3": true,
+   "skor": "1-1 (İY 1-0)",
+   "sonuc": false
+  },
+  {
+   "id": "401896717",
+   "nesine": 3452279,
+   "mac": "Olympiakos – Aek",
+   "lig": "Yunanistan Süper Lig",
+   "t": 1798048800000,
+   "saat": "21:00",
+   "kaynak": "İddaa",
+   "tur": "beraberlik",
+   "pazar": "X/1",
+   "p": 0.1574,
+   "oran": 4.48,
+   "evOnde": 0.372,
+   "depOnde": 0.213,
+   "iyBerabere": 0.415,
+   "xg": [
+    1.65,
+    1.07
+   ],
+   "hepsi": {
+    "1/2": 0.0261,
+    "2/1": 0.0317,
+    "1/X": 0.0468,
+    "2/X": 0.0538,
+    "X/1": 0.1574,
+    "X/2": 0.0887,
+    "X/X": 0.1426
+   },
+   "kCanli": 0.9633,
+   "ilk3": true,
+   "skor": "1-1 (İY 1-0)",
+   "sonuc": false
+  }
+ ],
+ "gol6": [
+  {
+   "id": "401896717",
+   "nesine": 3452279,
+   "mac": "Olympiakos – Aek",
+   "lig": "Yunanistan Süper Lig",
+   "t": 1798048800000,
+   "saat": "21:00",
+   "kaynak": "İddaa",
+   "pazar": "6+",
+   "p": 0.0607,
+   "oran": 12.4,
+   "beklenen": 2.81,
+   "kCanli": 1.0275,
+   "ilk3": true,
+   "skor": "1-1 (İY 1-0)",
+   "sonuc": false
+  }
+ ],
+ "donusTum": 1,
+ "beraberlikTum": 1,
+ "gol6Tum": 1,
+ "tamam": true
+}

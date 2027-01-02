@@ -1,0 +1,183 @@
+{
+ "gun": "2026-12-28",
+ "kilit": 1798460562948,
+ "kilitSaat": "2026-12-28 15:22",
+ "donus": [
+  {
+   "id": "401885354",
+   "nesine": 3409911,
+   "mac": "Maritimo – Braga",
+   "lig": "Portekiz Premier Lig",
+   "t": 1798480800000,
+   "saat": "21:00",
+   "kaynak": "Pinnacle",
+   "tur": "dönüş",
+   "pazar": "1/2",
+   "p": 0.0336,
+   "oran": 23.15,
+   "p12": 0.0336,
+   "p21": 0.0258,
+   "evOnde": 0.176,
+   "depOnde": 0.407,
+   "iyBerabere": 0.417,
+   "xg": [
+    0.9,
+    1.73
+   ],
+   "hepsi": {
+    "1/2": 0.0336,
+    "2/1": 0.0258,
+    "1/X": 0.0425,
+    "2/X": 0.0489,
+    "X/1": 0.0714,
+    "X/2": 0.1782,
+    "X/X": 0.1432
+   },
+   "kCanli": 0.9642,
+   "ilk3": true,
+   "skor": "0-2 (İY 0-0)",
+   "sonuc": false
+  },
+  {
+   "id": "401885355",
+   "nesine": 3409916,
+   "mac": "Gil Vicente – Arouca",
+   "lig": "Portekiz Premier Lig",
+   "t": 1798483500000,
+   "saat": "21:45",
+   "kaynak": "Pinnacle",
+   "tur": "dönüş",
+   "pazar": "2/1",
+   "p": 0.0302,
+   "oran": 27,
+   "p12": 0.0257,
+   "p21": 0.0302,
+   "evOnde": 0.339,
+   "depOnde": 0.219,
+   "iyBerabere": 0.442,
+   "xg": [
+    1.44,
+    1.02
+   ],
+   "hepsi": {
+    "1/2": 0.0257,
+    "2/1": 0.0302,
+    "1/X": 0.0464,
+    "2/X": 0.0534,
+    "X/1": 0.1536,
+    "X/2": 0.0985,
+    "X/X": 0.1627
+   },
+   "kCanli": 0.9642,
+   "ilk3": true,
+   "skor": "1-1 (İY 1-1)",
+   "sonuc": false
+  },
+  {
+   "id": "401885354",
+   "nesine": 3409911,
+   "mac": "Maritimo – Braga",
+   "lig": "Portekiz Premier Lig",
+   "t": 1798480800000,
+   "saat": "21:00",
+   "kaynak": "Pinnacle",
+   "tur": "beraberlik",
+   "pazar": "X/2",
+   "p": 0.1782,
+   "oran": 4.17,
+   "evOnde": 0.176,
+   "depOnde": 0.407,
+   "iyBerabere": 0.417,
+   "xg": [
+    0.9,
+    1.73
+   ],
+   "hepsi": {
+    "1/2": 0.0336,
+    "2/1": 0.0258,
+    "1/X": 0.0425,
+    "2/X": 0.0489,
+    "X/1": 0.0714,
+    "X/2": 0.1782,
+    "X/X": 0.1432
+   },
+   "kCanli": 0.9642,
+   "ilk3": true,
+   "skor": "0-2 (İY 0-0)",
+   "sonuc": true
+  },
+  {
+   "id": "401885355",
+   "nesine": 3409916,
+   "mac": "Gil Vicente – Arouca",
+   "lig": "Portekiz Premier Lig",
+   "t": 1798483500000,
+   "saat": "21:45",
+   "kaynak": "Pinnacle",
+   "tur": "beraberlik",
+   "pazar": "X/1",
+   "p": 0.1536,
+   "oran": 4.7,
+   "evOnde": 0.339,
+   "depOnde": 0.219,
+   "iyBerabere": 0.442,
+   "xg": [
+    1.44,
+    1.02
+   ],
+   "hepsi": {
+    "1/2": 0.0257,
+    "2/1": 0.0302,
+    "1/X": 0.0464,
+    "2/X": 0.0534,
+    "X/1": 0.1536,
+    "X/2": 0.0985,
+    "X/X": 0.1627
+   },
+   "kCanli": 0.9642,
+   "ilk3": false,
+   "skor": "1-1 (İY 1-1)",
+   "sonuc": false
+  }
+ ],
+ "gol6": [
+  {
+   "id": "401885354",
+   "nesine": 3409911,
+   "mac": "Maritimo – Braga",
+   "lig": "Portekiz Premier Lig",
+   "t": 1798480800000,
+   "saat": "21:00",
+   "kaynak": "Pinnacle",
+   "pazar": "6+",
+   "p": 0.0463,
+   "oran": 12.65,
+   "beklenen": 2.63,
+   "kCanli": 1.0081,
+   "ilk3": true,
+   "skor": "0-2 (İY 0-0)",
+   "sonuc": false
+  },
+  {
+   "id": "401885355",
+   "nesine": 3409916,
+   "mac": "Gil Vicente – Arouca",
+   "lig": "Portekiz Premier Lig",
+   "t": 1798483500000,
+   "saat": "21:45",
+   "kaynak": "Pinnacle",
+   "pazar": "6+",
+   "p": 0.036,
+   "oran": 18.35,
+   "beklenen": 2.46,
+   "kCanli": 1.0081,
+   "ilk3": true,
+   "skor": "1-1 (İY 1-1)",
+   "sonuc": false
+  }
+ ],
+ "donusTum": 2,
+ "beraberlikTum": 2,
+ "gol6Tum": 2,
+ "tamam": true
+}
